@@ -22,4 +22,14 @@
 
 각 방식은 예측 정확도, 모델의 해석 가능성, 추후 병원 추천과의 연계 측면에서 비교 분석되며, 실제 서비스에 적합한 모델 구조를 선별할 예정입니다.  
 
-이 예측 시스템은 **자가진단 → 진료과 추천 → 병원 필터링**의 전체 흐름으로 확장되어, 케어픽의 핵심 기능으로 자리 잡을 예정입니다.  
+이 예측 시스템은 **자가진단 → 진료과 추천 → 병원 필터링**의 전체 흐름으로 확장되어, 케어픽의 핵심 기능으로 자리 잡을 예정입니다.
+
+---
+## 📑 문서 가이드  
+
+### **질병 직접 예측 모델**
+- [🧷 훈련 데이터 생성 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/훈련-데이터-생성)
+- [🧠 학습 과정 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/학습-과정)
+- [📎 테스트 데이터 생성 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/테스트-데이터-생성)
+- [🔍 예측 과정 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/예측-과정)
+  
