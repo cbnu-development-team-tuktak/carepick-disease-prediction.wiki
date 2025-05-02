@@ -28,8 +28,8 @@
 ## 📑 문서 가이드  
 
 ### **질병 직접 예측 모델**
-- [🧷 훈련 데이터 생성 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/훈련-데이터-생성)
-- [🧠 학습 과정 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/학습-과정)
-- [📎 테스트 데이터 생성 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/테스트-데이터-생성)
-- [🔍 예측 과정 (ver B)](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/예측-과정)
+- [🧷 훈련 데이터 생성](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/훈련-데이터-생성)
+- [🧠 학습 과정](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/학습-과정)
+- [📎 테스트 데이터 생성](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/테스트-데이터-생성)
+- [🔍 예측 과정](https://github.com/cbnu-development-team-tuktak/carepick-disease-prediction/wiki/예측-과정)
   
